@@ -7,6 +7,7 @@
 [Dynamics CRM & 365 - Dicas](https://www.youtube.com/watch?v=4ynfwNX-FzM&list=PLVqvo_VT9SSDNnM2U4dOdLUrYvKPIdw4j) <br>
 [Microsoft Dynamics 365 & CRM - Processos de Fluxos de Trabalho(Workflow)](https://www.youtube.com/watch?v=aAfQCuxEEv0) <br>
 
+[Microsoft Dynamics CRM 2016](https://www.udemy.com/course/microsoft-dynamics-crm-2016/) <br>
 [Introdução ao Microsoft Dynamics ERP AX 2012 - Português](https://www.udemy.com/course/introducao-ao-microsoft-dynamics-ax-2012-portugues/) <br>
 [Development I - Microsoft Dynamics ERP AX 2012 (Português)](https://www.udemy.com/course/devi-dax2012-ptbr/) <br>
 
