@@ -35,6 +35,8 @@ Seguir para o exame ...
 
 **Exame MB-800: Consultor Funcional do Microsoft Dynamics 365 Business Central**
 
+[Trilha oficial Microsoft](https://docs.microsoft.com/en-us/learn/certifications/exams/mb-800) <br>
+
 [????]() <br>
 [????]() <br>
 [????]() <br>
@@ -45,6 +47,4 @@ Preparatório
 [????]() <br>
 
 Seguir para o exame ...
-
-[Trilha oficial Microsoft](https://docs.microsoft.com/en-us/learn/certifications/exams/mb-800) <br>
 
