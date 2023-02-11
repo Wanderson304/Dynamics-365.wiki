@@ -19,6 +19,6 @@
 
 **Outros**
 
-[]() <br>
+[Webinars Dynamics 365 Business Centra](https://www.youtube.com/watch?v=WjAexhLmQ9s&list=PLC6lly-6bEuV2M5oKlrpBnHSMPhyIyDlV) <br>
 []() <br>
 []() <br>
