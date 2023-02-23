@@ -20,5 +20,5 @@
 **Outros**
 
 [Webinars Dynamics 365 Business Central](https://www.youtube.com/watch?v=WjAexhLmQ9s&list=PLC6lly-6bEuV2M5oKlrpBnHSMPhyIyDlV) <br>
-[]() <br>
+[Notificações nos aplicativos baseados em modelos no Dynamics 365 CRM](https://www.youtube.com/watch?v=L3a_uvu7NW0) <br>
 []() <br>
