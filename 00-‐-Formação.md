@@ -19,8 +19,8 @@
 
 **Microsoft Dynamics 365 Business Central**
 
-[????]() <br>
-[????]() <br>
+[Get started using Business Central](https://learn.microsoft.com/pt-br/collections/nke2ako136jydk) <br>
+[Extend Business Central](https://learn.microsoft.com/pt-br/collections/d82ki43w52m1m4) <br>
 
 **Outros**
 
