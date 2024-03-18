@@ -2,7 +2,7 @@
 
 [Doc geral Microsoft Dynamics CRM](https://learn.microsoft.com/pt-br/dynamics365/) <br>
 [Doc tecnica Microsoft Dynamics CRM](https://learn.microsoft.com/pt-br/dynamics365/get-started/) <br>
-[Planos de carreira Microsoft Dynamics](https://learn.microsoft.com/pt-br/collections/e21nurz5ngoy27) - [[Escolha a trilha funcional]]<br>
+[Planos de carreira/credenciais Microsoft Dynamics](https://learn.microsoft.com/pt-br/collections/e21nurz5ngoy27) - [[Escolha a trilha funcional]]<br>
 
 **Obs:** Focar na formação de Funcional e Administrador <br>
 
@@ -18,7 +18,6 @@
 [Conceitos básicos do Microsoft Dynamics 365 (ERP)](https://learn.microsoft.com/pt-br/credentials/certifications/exams/mb-920/) <br>
 
 [Administração do Microsoft Dynamics CRM](https://www.udemy.com/course/microsoft-dynamics-crm-administration/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.EN_cc.BR&utm_term=_._ag_119370706961_._ad_658067503893_._kw__._de_c_._dm__._pl__._ti_dsa-39880105563_._li_9100141_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjwqdqvBhCPARIsANrmZhNLozq4RNXHUji9WxNmjUvPMo4dTerMNWMqcVcG35wxWjoORA0rMq4aAvkoEALw_wcB&couponCode=2021PM25) <br>
-
 
 **Microsoft Dynamics 365 Business Central**
 
