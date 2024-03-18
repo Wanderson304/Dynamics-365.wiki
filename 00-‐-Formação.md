@@ -1,6 +1,7 @@
 **Formação**
 
-[Doc Microsoft Dynamics CRM](https://docs.microsoft.com/pt-br/dynamics365/get-started/intro-crossapp-index) <br>
+[Doc geral Microsoft Dynamics CRM](https://learn.microsoft.com/pt-br/dynamics365/) <br>
+[Doc tecnica Microsoft Dynamics CRM](https://learn.microsoft.com/pt-br/dynamics365/get-started/) <br>
 
 **Obs:** Focar na formação de Funcional e Administrador <br>
 
