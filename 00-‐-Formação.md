@@ -2,6 +2,7 @@
 
 [Doc geral Microsoft Dynamics CRM](https://learn.microsoft.com/pt-br/dynamics365/) <br>
 [Doc tecnica Microsoft Dynamics CRM](https://learn.microsoft.com/pt-br/dynamics365/get-started/) <br>
+[Planos de carreira Microsoft Dynamics](https://learn.microsoft.com/pt-br/collections/e21nurz5ngoy27) - [[Escolha a trilha funcional]]<br>
 
 **Obs:** Focar na formação de Funcional e Administrador <br>
 
