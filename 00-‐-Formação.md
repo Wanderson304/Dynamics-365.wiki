@@ -19,6 +19,8 @@
 
 **Microsoft Dynamics 365 Business Central**
 
+[Roteiros de aprendizagem](https://learn.microsoft.com/pt-br/training/dynamics365/business-central) [[Tente finalizar todos]] <br>
+
 [Get started using Business Central](https://learn.microsoft.com/pt-br/collections/nke2ako136jydk) <br>
 [Extend Business Central](https://learn.microsoft.com/pt-br/collections/d82ki43w52m1m4) <br>
 [Implantar e configurar o Microsoft Dynamics 365 Business Central](https://learn.microsoft.com/pt-br/training/paths/deploy-configure-dynamics-365-business-central/) <br>
