@@ -21,9 +21,11 @@
 
 [Get started using Business Central](https://learn.microsoft.com/pt-br/collections/nke2ako136jydk) <br>
 [Extend Business Central](https://learn.microsoft.com/pt-br/collections/d82ki43w52m1m4) <br>
+[Implantar e configurar o Microsoft Dynamics 365 Business Central](https://learn.microsoft.com/pt-br/training/paths/deploy-configure-dynamics-365-business-central/) <br>
+[Microsoft Dynamics 365 Business Central Functional Consultant](https://learn.microsoft.com/pt-br/training/courses/mb-800t00) <br>
+[Administrar o Dynamics 365 Business Central Online](https://learn.microsoft.com/pt-br/training/modules/admin-online-dynamics-365-business-central/) <br>
 
 **Outros**
 
 [Webinars Dynamics 365 Business Central](https://www.youtube.com/watch?v=WjAexhLmQ9s&list=PLC6lly-6bEuV2M5oKlrpBnHSMPhyIyDlV) <br>
 [Notificações nos aplicativos baseados em modelos no Dynamics 365 CRM](https://www.youtube.com/watch?v=L3a_uvu7NW0) <br>
-[]() <br>
