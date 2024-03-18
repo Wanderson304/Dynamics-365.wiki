@@ -13,9 +13,8 @@
 [Introdução ao Microsoft Dynamics ERP AX 2012 - Português](https://www.udemy.com/course/introducao-ao-microsoft-dynamics-ax-2012-portugues/) <br>
 [Development I - Microsoft Dynamics ERP AX 2012 (Português)](https://www.udemy.com/course/devi-dax2012-ptbr/) <br>
 
-[Microsoft Dynamics AX 2012 R3 Development - Level 1](https://www.udemy.com/course/microsoft-dynamic-ax-2012-r3-development-customization/) <br>
-[Microsoft Dynamics AX 2012 R3 Programming - Level 2](https://www.udemy.com/course/microsoft-dynamics-ax-2012-r3-programming-level-2/) <br>
-[Microsoft Dynamics AX 2012 R3 Programming - Level 3](https://www.udemy.com/course/microsoft-dynamics-ax-2012-r3-programming-level-3/) <br>
+[Administração do Microsoft Dynamics CRM](https://www.udemy.com/course/microsoft-dynamics-crm-administration/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.EN_cc.BR&utm_term=_._ag_119370706961_._ad_658067503893_._kw__._de_c_._dm__._pl__._ti_dsa-39880105563_._li_9100141_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjwqdqvBhCPARIsANrmZhNLozq4RNXHUji9WxNmjUvPMo4dTerMNWMqcVcG35wxWjoORA0rMq4aAvkoEALw_wcB&couponCode=2021PM25) <br>
+
 
 **Microsoft Dynamics 365 Business Central**
 
