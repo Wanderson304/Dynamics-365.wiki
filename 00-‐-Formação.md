@@ -2,7 +2,6 @@
 
 [Doc geral Microsoft Dynamics CRM](https://learn.microsoft.com/pt-br/dynamics365/) <br>
 [Doc tecnica Microsoft Dynamics CRM](https://learn.microsoft.com/pt-br/dynamics365/get-started/) <br>
-[Planos de carreira/credenciais Microsoft Dynamics](https://learn.microsoft.com/pt-br/collections/e21nurz5ngoy27) - [[Escolha a trilha funcional]]<br>
 
 **Obs:** Focar na formação de Funcional e Administrador <br>
 
@@ -31,6 +30,12 @@
 [Microsoft Dynamics 365 Business Central Functional Consultant](https://learn.microsoft.com/pt-br/training/courses/mb-800t00) <br>
 [Administrar o Dynamics 365 Business Central Online](https://learn.microsoft.com/pt-br/training/modules/admin-online-dynamics-365-business-central/) <br>
 [CREDENCIAL: Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate](https://learn.microsoft.com/pt-br/credentials/certifications/d365-business-central-functional-consultant-associate/?ns-enrollment-type=Collection&ns-enrollment-id=e21nurz5ngoy27&practice-assessment-type=certification) - [[FAÇA O TESTE]] <br>
+
+**Plano de carreira do Consultor Funcional – Coleção oficial do Microsoft Learn** <br>
+
+[Trilha funcionais](https://learn.microsoft.com/pt-br/collections/e21nurz5ngoy27) <br>
+OBS: Faça a trilha de acordo com seu senário de trabalho atual <br>
+
 **Outros**
 
 [Webinars Dynamics 365 Business Central](https://www.youtube.com/watch?v=WjAexhLmQ9s&list=PLC6lly-6bEuV2M5oKlrpBnHSMPhyIyDlV) <br>
