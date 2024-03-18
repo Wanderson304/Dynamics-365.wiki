@@ -30,7 +30,7 @@
 [Implantar e configurar o Microsoft Dynamics 365 Business Central](https://learn.microsoft.com/pt-br/training/paths/deploy-configure-dynamics-365-business-central/) <br>
 [Microsoft Dynamics 365 Business Central Functional Consultant](https://learn.microsoft.com/pt-br/training/courses/mb-800t00) <br>
 [Administrar o Dynamics 365 Business Central Online](https://learn.microsoft.com/pt-br/training/modules/admin-online-dynamics-365-business-central/) <br>
-
+[CREDENCIAL: Microsoft Certified: Dynamics 365 Business Central Functional Consultant Associate](https://learn.microsoft.com/pt-br/credentials/certifications/d365-business-central-functional-consultant-associate/?ns-enrollment-type=Collection&ns-enrollment-id=e21nurz5ngoy27&practice-assessment-type=certification) - [[FAÇA O TESTE]] <br>
 **Outros**
 
 [Webinars Dynamics 365 Business Central](https://www.youtube.com/watch?v=WjAexhLmQ9s&list=PLC6lly-6bEuV2M5oKlrpBnHSMPhyIyDlV) <br>
