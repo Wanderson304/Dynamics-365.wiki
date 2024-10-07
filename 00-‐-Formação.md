@@ -38,7 +38,7 @@
 
 **Plano de carreira do Consultor Funcional – Coleção oficial do Microsoft Learn** <br>
 
-[Trilha funcionais](https://learn.microsoft.com/pt-br/collections/e21nurz5ngoy27)  - OBS: Faça a trilha de acordo com seu senário de trabalho atual <br>
+[Trilha funcionais](https://learn.microsoft.com/pt-br/collections/e21nurz5ngoy27)  - [[OBS: Faça a trilha de acordo com seu senário de trabalho atual ]]<br>
 
 **Outros**
 
