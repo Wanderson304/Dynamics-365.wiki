@@ -5,7 +5,7 @@
 
 **Obs:** Focar na formação de Funcional e Administrador <br>
 
-[Microsoft Dynamics 365 ](https://www.youtube.com/watch?v=7_MaPyMLipI&list=PL8tE_4NLzbak7znNvnud23Ul0yoY3EI7b&index=2) - Aula - ... <br>
+[Microsoft Dynamics 365 ](https://www.youtube.com/watch?v=7_MaPyMLipI&list=PL8tE_4NLzbak7znNvnud23Ul0yoY3EI7b&index=2) - Aula 02 - ... <br>
 [Essential Microsoft Dynamics 365 for the Administrator](https://www.udemy.com/course/essential-microsoft-dynamics-365-for-the-administrator/?utm_source=adwords&utm_medium=udemyads&utm_campaign=Webindex_Catchall_la.EN_cc.BR&campaigntype=Search&portfolio=Brazil&language=EN&product=Course&test=&audience=DSA&topic=&priority=&utm_content=deal4584&utm_term=_._ag_119370706961_._ad_488880694993_._kw__._de_c_._dm__._pl__._ti_dsa-43413768253_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjwjY64BhCaARIsAIfc7YY_sGZ-2L_kHy4QCIYeOGzNIJ3BGeZHDBLD201g3ndMAdTtyT1yoS4aArbrEALw_wcB) <br>
 [Microsoft Dynamics 365 Fundamentals (CRM)](https://learn.microsoft.com/pt-br/training/courses/mb-910t00) <br>
 
